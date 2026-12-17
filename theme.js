@@ -1,0 +1,2 @@
+/* Chọn giao diện trước khi vẽ để không chớp sáng/tối. Chạy chặn trong <head>, ngay sau thẻ meta mauThanh. */
+(function () { try { var m = localStorage.getItem("ch2_theme") || "system"; if (m === "dark" || (m === "system" && matchMedia("(prefers-color-scheme: dark)").matches)) { document.documentElement.dataset.theme = "dark"; document.getElementById("mauThanh").content = "#0F0F0E"; } } catch (e) {} })();
